@@ -1,0 +1,383 @@
+{
+ "cloud_outage": [
+  {
+   "restart_gateway": false,
+   "alarms_sent_during_outage": 12,
+   "alarms_delivered_to_caregiver_during_outage": 12,
+   "caregiver_latency_ms_cloud_up": {
+    "n": 3,
+    "mean": 16.75,
+    "p50": 19.11,
+    "p99": 21.42,
+    "max": 21.46
+   },
+   "caregiver_latency_ms_cloud_down": {
+    "n": 12,
+    "mean": 19.81,
+    "p50": 20.4,
+    "p99": 21.91,
+    "max": 21.99
+   },
+   "outbox_rows_queued_at_cloud_return": 50,
+   "messages_generated": 60,
+   "messages_lost": 0,
+   "outage_s": 45.3,
+   "time_to_empty_outbox_s": 1.27,
+   "queued_message_delay_s": {
+    "n": 50,
+    "mean": 27.42,
+    "p50": 26.77,
+    "p99": 44.41,
+    "max": 44.43
+   },
+   "incidents_published": 15,
+   "incidents_in_cloud": 15,
+   "incident_final_state_match": 15,
+   "feedback_published": 15,
+   "feedback_in_cloud": 15,
+   "lost_detail": [],
+   "put_never_sent": []
+  },
+  {
+   "restart_gateway": true,
+   "alarms_sent_during_outage": 12,
+   "alarms_delivered_to_caregiver_during_outage": 12,
+   "caregiver_latency_ms_cloud_up": {
+    "n": 3,
+    "mean": 15.68,
+    "p50": 16.88,
+    "p99": 20.83,
+    "max": 20.91
+   },
+   "caregiver_latency_ms_cloud_down": {
+    "n": 12,
+    "mean": 19.75,
+    "p50": 19.82,
+    "p99": 21.27,
+    "max": 21.3
+   },
+   "outbox_rows_queued_at_cloud_return": 50,
+   "messages_generated": 60,
+   "messages_lost": 0,
+   "outage_s": 45.8,
+   "time_to_empty_outbox_s": 2.7,
+   "queued_message_delay_s": {
+    "n": 50,
+    "mean": 29.06,
+    "p50": 28.84,
+    "p99": 46.37,
+    "max": 46.38
+   },
+   "incidents_published": 15,
+   "incidents_in_cloud": 15,
+   "incident_final_state_match": 15,
+   "feedback_published": 15,
+   "feedback_in_cloud": 15,
+   "lost_detail": [],
+   "put_never_sent": []
+  }
+ ],
+ "local_alarm": [
+  {
+   "mode": "normal",
+   "alarms": 1,
+   "delivered": true,
+   "local": 0,
+   "local_delay_ms": null,
+   "ack_delay_ms": 0.0
+  },
+  {
+   "mode": "normal",
+   "alarms": 1,
+   "delivered": true,
+   "local": 0,
+   "local_delay_ms": null,
+   "ack_delay_ms": 0.0
+  },
+  {
+   "mode": "normal",
+   "alarms": 1,
+   "delivered": true,
+   "local": 0,
+   "local_delay_ms": null,
+   "ack_delay_ms": 0.0
+  },
+  {
+   "mode": "normal",
+   "alarms": 1,
+   "delivered": true,
+   "local": 0,
+   "local_delay_ms": null,
+   "ack_delay_ms": 0.0
+  },
+  {
+   "mode": "normal",
+   "alarms": 1,
+   "delivered": true,
+   "local": 0,
+   "local_delay_ms": null,
+   "ack_delay_ms": 0.5340576171875
+  },
+  {
+   "mode": "normal",
+   "alarms": 1,
+   "delivered": true,
+   "local": 0,
+   "local_delay_ms": null,
+   "ack_delay_ms": 0.0
+  },
+  {
+   "mode": "normal",
+   "alarms": 1,
+   "delivered": true,
+   "local": 0,
+   "local_delay_ms": null,
+   "ack_delay_ms": 0.0
+  },
+  {
+   "mode": "normal",
+   "alarms": 1,
+   "delivered": true,
+   "local": 0,
+   "local_delay_ms": null,
+   "ack_delay_ms": 0.0
+  },
+  {
+   "mode": "normal",
+   "alarms": 1,
+   "delivered": true,
+   "local": 0,
+   "local_delay_ms": null,
+   "ack_delay_ms": 0.0
+  },
+  {
+   "mode": "normal",
+   "alarms": 1,
+   "delivered": true,
+   "local": 0,
+   "local_delay_ms": null,
+   "ack_delay_ms": 1.0404586791992188
+  },
+  {
+   "mode": "broker_down",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 0.0,
+   "ack_delay_ms": null,
+   "queued_alarm_delivered_after_broker_return_s": 0.79
+  },
+  {
+   "mode": "broker_down",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 0.0,
+   "ack_delay_ms": null,
+   "queued_alarm_delivered_after_broker_return_s": 0.78
+  },
+  {
+   "mode": "broker_down",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 0.0,
+   "ack_delay_ms": null,
+   "queued_alarm_delivered_after_broker_return_s": 0.77
+  },
+  {
+   "mode": "broker_down",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 0.0,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "broker_down",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 0.0,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "broker_down",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 0.0,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "broker_down",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 0.0,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "broker_down",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 0.0,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "broker_down",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 0.0,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "broker_down",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 0.0,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "link_blackhole",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 2036.9555950164795,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "link_blackhole",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 2050.4941940307617,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "link_blackhole",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 2036.4272594451904,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "link_blackhole",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 2034.618854522705,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "link_blackhole",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 2030.4431915283203,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "link_blackhole",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 2024.5051383972168,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "link_blackhole",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 2031.9652557373047,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "link_blackhole",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 2029.2069911956787,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "link_blackhole",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 2026.8397331237793,
+   "ack_delay_ms": null
+  },
+  {
+   "mode": "link_blackhole",
+   "alarms": 1,
+   "delivered": false,
+   "local": 1,
+   "local_delay_ms": 2051.5732765197754,
+   "ack_delay_ms": null
+  }
+ ],
+ "local_alarm_summary": [
+  {
+   "mode": "normal",
+   "trials": 10,
+   "delivered": 10,
+   "local_alarms": 0,
+   "local_delay_ms": {
+    "n": 0
+   },
+   "ack_delay_ms": {
+    "n": 10,
+    "mean": 0.16,
+    "p50": 0.0,
+    "p99": 0.99,
+    "max": 1.04
+   },
+   "queued_delivery_s": []
+  },
+  {
+   "mode": "broker_down",
+   "trials": 10,
+   "delivered": 0,
+   "local_alarms": 10,
+   "local_delay_ms": {
+    "n": 10,
+    "mean": 0.0,
+    "p50": 0.0,
+    "p99": 0.0,
+    "max": 0.0
+   },
+   "ack_delay_ms": {
+    "n": 0
+   },
+   "queued_delivery_s": [
+    0.79,
+    0.78,
+    0.77
+   ]
+  },
+  {
+   "mode": "link_blackhole",
+   "trials": 10,
+   "delivered": 0,
+   "local_alarms": 10,
+   "local_delay_ms": {
+    "n": 10,
+    "mean": 2035.3,
+    "p50": 2033.29,
+    "p99": 2051.48,
+    "max": 2051.57
+   },
+   "ack_delay_ms": {
+    "n": 0
+   },
+   "queued_delivery_s": []
+  }
+ ],
+ "local_fallback_s": 2.0
+}

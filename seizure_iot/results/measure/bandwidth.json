@@ -1,0 +1,182 @@
+{
+ "device_hours": 1.73,
+ "alarms": 21,
+ "alarms_per_h": 12.12,
+ "counts": {
+  "heartbeat": 1245,
+  "alarm": 21,
+  "incident:seizure/open": 9,
+  "summary": 8,
+  "incident:device_lost/open": 8,
+  "incident:device_back/closed": 7,
+  "incident:seizure/escalated": 14
+ },
+ "mean_payload_B": {
+  "heartbeat": 126.1,
+  "alarm": 126.7,
+  "incident:seizure/open": 312.4,
+  "summary": 1582.2,
+  "incident:device_lost/open": 235.9,
+  "incident:device_back/closed": 237.7,
+  "incident:seizure/escalated": 472.7
+ },
+ "incident_publishes_per_alarm": 1.1,
+ "raw_eeg_B_per_h": 3686400.0,
+ "scenarios": {
+  "idle (0 alarms/h)": {
+   "rows": [
+    {
+     "link": "patch -> broker",
+     "message": "heartbeat",
+     "payload_B_h": 90582,
+     "wire_B_h": 113567
+    },
+    {
+     "link": "patch -> broker",
+     "message": "summary (1/h)",
+     "payload_B_h": 5687,
+     "wire_B_h": 5720
+    },
+    {
+     "link": "patch -> broker",
+     "message": "alarm",
+     "payload_B_h": 0,
+     "wire_B_h": 0
+    },
+    {
+     "link": "gateway -> broker",
+     "message": "incident",
+     "payload_B_h": 0,
+     "wire_B_h": 0
+    },
+    {
+     "link": "gateway -> cloud",
+     "message": "summary (1/h)",
+     "payload_B_h": 5727,
+     "wire_B_h": 6127
+    },
+    {
+     "link": "gateway -> cloud",
+     "message": "incident",
+     "payload_B_h": 0,
+     "wire_B_h": 0
+    },
+    {
+     "link": "gateway -> cloud",
+     "message": "feedback (1 per incident)",
+     "payload_B_h": 0,
+     "wire_B_h": 0
+    }
+   ],
+   "total_payload_B_h": 101996,
+   "total_wire_B_h": 125414,
+   "vs_raw_eeg_percent": 3.402
+  },
+  "replay rate (12.1 alarms/h)": {
+   "rows": [
+    {
+     "link": "patch -> broker",
+     "message": "heartbeat",
+     "payload_B_h": 90582,
+     "wire_B_h": 113567
+    },
+    {
+     "link": "patch -> broker",
+     "message": "summary (1/h)",
+     "payload_B_h": 5687,
+     "wire_B_h": 5720
+    },
+    {
+     "link": "patch -> broker",
+     "message": "alarm",
+     "payload_B_h": 1535,
+     "wire_B_h": 1947
+    },
+    {
+     "link": "gateway -> broker",
+     "message": "incident",
+     "payload_B_h": 5440,
+     "wire_B_h": 5931
+    },
+    {
+     "link": "gateway -> cloud",
+     "message": "summary (1/h)",
+     "payload_B_h": 5727,
+     "wire_B_h": 6127
+    },
+    {
+     "link": "gateway -> cloud",
+     "message": "incident",
+     "payload_B_h": 9235,
+     "wire_B_h": 18004
+    },
+    {
+     "link": "gateway -> cloud",
+     "message": "feedback (1 per incident)",
+     "payload_B_h": 2262,
+     "wire_B_h": 7570
+    }
+   ],
+   "total_payload_B_h": 120468,
+   "total_wire_B_h": 158866,
+   "vs_raw_eeg_percent": 4.31
+  },
+  "1 alarm/h": {
+   "rows": [
+    {
+     "link": "patch -> broker",
+     "message": "heartbeat",
+     "payload_B_h": 90582,
+     "wire_B_h": 113567
+    },
+    {
+     "link": "patch -> broker",
+     "message": "summary (1/h)",
+     "payload_B_h": 5687,
+     "wire_B_h": 5720
+    },
+    {
+     "link": "patch -> broker",
+     "message": "alarm",
+     "payload_B_h": 127,
+     "wire_B_h": 161
+    },
+    {
+     "link": "gateway -> broker",
+     "message": "incident",
+     "payload_B_h": 449,
+     "wire_B_h": 490
+    },
+    {
+     "link": "gateway -> cloud",
+     "message": "summary (1/h)",
+     "payload_B_h": 5727,
+     "wire_B_h": 6127
+    },
+    {
+     "link": "gateway -> cloud",
+     "message": "incident",
+     "payload_B_h": 762,
+     "wire_B_h": 1486
+    },
+    {
+     "link": "gateway -> cloud",
+     "message": "feedback (1 per incident)",
+     "payload_B_h": 187,
+     "wire_B_h": 625
+    }
+   ],
+   "total_payload_B_h": 103521,
+   "total_wire_B_h": 128176,
+   "vs_raw_eeg_percent": 3.477
+  }
+ },
+ "assumptions": {
+  "http_headers_B": [
+   250,
+   150
+  ],
+  "edge_B": 8,
+  "note": "replay segments are seizure-adjacent, so the alarm rate is higher than in daily life; use the idle and per-alarm numbers to extrapolate; summary size depends on alarm rate; TCP/IP framing and TLS not included"
+ }
+}

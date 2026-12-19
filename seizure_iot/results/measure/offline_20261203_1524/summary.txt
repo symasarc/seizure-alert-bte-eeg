@@ -1,0 +1,10 @@
+﻿PC IP: <pc-ip>
+Phone IP used: <phone-ip> (requested <phone-ip>)
+Internet check: tcp 1.1.1.1:443 reachable=False; dns example.com resolved=False
+Patch exit code: 1
+Alarms in patch jsonl: 3 (delivered=true: 1)
+'local fallback' count in patch.log: 0
+Incidents:
+Cloud PID: 25504
+Expo PID: 25544
+Expo URL: exp://<pc-ip>:8081

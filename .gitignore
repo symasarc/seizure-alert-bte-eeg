@@ -1,0 +1,43 @@
+# data (large, downloadable)
+/data/
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*.pyc
+
+# generated outputs (measurement results and trained models stay tracked)
+seizure_iot/results/*
+!seizure_iot/results/.gitkeep
+!seizure_iot/results/measure/
+!seizure_iot/results/measure/**
+*.log
+*.db
+dist/
+build/
+
+# mobile / web
+node_modules/
+.expo/
+app/dist/
+.gradle/
+
+# secrets and generated broker files
+.env
+*.pem
+*.key
+seizure_iot/broker/users.local
+seizure_iot/broker/passwd
+seizure_iot/broker/acl
+seizure_iot/broker/cloud_tokens.local
+seizure_iot/broker/mosquitto.run.conf
+seizure_iot/broker/*.pid
+
+# editor / OS
+.claude/
+.vscode/
+Thumbs.db
+.DS_Store
+desktop.ini

@@ -1,0 +1,17 @@
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+lightgbm==4.7.0
+pyedflib==0.1.42
+pyyaml==6.0.4
+joblib==1.6.0
+tqdm==4.70.1
+matplotlib==3.10.9
+paho-mqtt==2.2.0
+fastapi==0.162.5
+uvicorn==0.54.0
+websockets==16.1.1
+openneuro-py==2026.9.1
+pytest==9.2.0
+httpx==0.28.1

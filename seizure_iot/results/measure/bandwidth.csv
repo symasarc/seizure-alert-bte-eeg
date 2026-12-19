@@ -1,0 +1,22 @@
+scenario,link,message,payload_B_h,wire_B_h
+idle (0 alarms/h),patch -> broker,heartbeat,90582,113567
+idle (0 alarms/h),patch -> broker,summary (1/h),5687,5720
+idle (0 alarms/h),patch -> broker,alarm,0,0
+idle (0 alarms/h),gateway -> broker,incident,0,0
+idle (0 alarms/h),gateway -> cloud,summary (1/h),5727,6127
+idle (0 alarms/h),gateway -> cloud,incident,0,0
+idle (0 alarms/h),gateway -> cloud,feedback (1 per incident),0,0
+replay rate (12.1 alarms/h),patch -> broker,heartbeat,90582,113567
+replay rate (12.1 alarms/h),patch -> broker,summary (1/h),5687,5720
+replay rate (12.1 alarms/h),patch -> broker,alarm,1535,1947
+replay rate (12.1 alarms/h),gateway -> broker,incident,5440,5931
+replay rate (12.1 alarms/h),gateway -> cloud,summary (1/h),5727,6127
+replay rate (12.1 alarms/h),gateway -> cloud,incident,9235,18004
+replay rate (12.1 alarms/h),gateway -> cloud,feedback (1 per incident),2262,7570
+1 alarm/h,patch -> broker,heartbeat,90582,113567
+1 alarm/h,patch -> broker,summary (1/h),5687,5720
+1 alarm/h,patch -> broker,alarm,127,161
+1 alarm/h,gateway -> broker,incident,449,490
+1 alarm/h,gateway -> cloud,summary (1/h),5727,6127
+1 alarm/h,gateway -> cloud,incident,762,1486
+1 alarm/h,gateway -> cloud,feedback (1 per incident),187,625

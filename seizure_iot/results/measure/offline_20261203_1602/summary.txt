@@ -1,0 +1,20 @@
+﻿PC IP: <pc-ip>
+Phone IP used: <phone-ip> (requested <phone-ip>)
+Internet check: tcp 1.1.1.1:443 reachable=False; dns example.com resolved=False
+Patch exit code: 0
+Alarms in patch jsonl: 3 (delivered=true: 3)
+'local fallback' count in patch.log: 1
+Incidents:
+  type=device_lost state=acked n_alarms=0 label=
+  type=seizure state=acked n_alarms=3 label=true
+  type=device_back state=closed n_alarms=0 label=
+  type=device_lost state=closed n_alarms=0 label=
+  type=seizure state=closed n_alarms=3 label=true
+  type=device_back state=closed n_alarms=0 label=
+  type=device_lost state=closed n_alarms=0 label=
+  type=seizure state=closed n_alarms=1 label=
+  type=device_back state=closed n_alarms=0 label=
+  type=device_lost state=closed n_alarms=0 label=
+Cloud PID: 22820
+Expo PID: 19168
+Expo URL: exp://<pc-ip>:8081

@@ -57,12 +57,12 @@ async function main() {
     v: VERSION, pid: PID, ts: now(), id: "inc1", type: "seizure", state: "open", start_ts: now(), last_ts: now(),
     n_alarms: 1, alarm_ids: [alarm.id], level: 0, t_dev_start: 12.5, t_dev_last: 12.5,
   });
-  await wait(new Promise<void>((r) => { const i = setInterval(() => received.some((m) => m.kind === "incident") && (clearInterval(i), r()), 50); }), 5000, "incident");
+  await wait(new Promise<void>((r) => { const i: ReturnType<typeof setInterval> = setInterval(() => received.some((m) => m.kind === "incident") && (clearInterval(i), r()), 50); }), 5000, "incident");
   console.log("OK incident received over ws");
 
   await cg.publishAck(PID, "inc1");
   await cg.publishFeedback(PID, { incident_id: "inc1", label: "true" });
-  await wait(new Promise<void>((r) => { const i = setInterval(() => acks.length && fbs.length && (clearInterval(i), r()), 50); }), 5000, "ack/feedback");
+  await wait(new Promise<void>((r) => { const i: ReturnType<typeof setInterval> = setInterval(() => acks.length && fbs.length && (clearInterval(i), r()), 50); }), 5000, "ack/feedback");
   assert.equal(acks[0].incident_id, "inc1");
   assert.equal(acks[0].by, "caregiver-anne");
   assert.equal(acks[0].v, VERSION);
@@ -84,7 +84,7 @@ async function main() {
   const alarm2 = { ...alarm, id: newId() };
   const n2 = received.length;
   pub("patch-p7", `patient/${PID}/alarm`, alarm2);
-  await wait(new Promise<void>((r) => { const i = setInterval(() => received.length > n2 && (clearInterval(i), r()), 50); }), 5000, "alarm after reconnect");
+  await wait(new Promise<void>((r) => { const i: ReturnType<typeof setInterval> = setInterval(() => received.length > n2 && (clearInterval(i), r()), 50); }), 5000, "alarm after reconnect");
   console.log("OK reconnect + resubscribe");
 
   assert.deepEqual(errors, []);

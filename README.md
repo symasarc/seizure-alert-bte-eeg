@@ -26,7 +26,7 @@ A behind-the-ear (bte) EEG patch detects seizures on the device every second. A 
 
 - Python 3.10 or newer
 - Mosquitto 2.x (MQTT broker), with `mosquitto_passwd` on the PATH
-- Node.js 20 or newer and npm (only for the app)
+- Node.js 22.13 or newer and npm (only for the app; React Native 0.88 requires it)
 - For the phone gateway: an Android phone with Termux (from GitHub or F-Droid)
 - About 70 GB of disk space for the SeizeIT2 EEG data (only needed to reproduce the experiments or to replay recordings)
 
@@ -89,10 +89,11 @@ python scripts/build_features_mov.py            # movement features (E14 only)
 | Same with 6 features (final, deployed model): 82.8% at 9.6 false alarms per hour | `python experiments/e11_cv.py --name 6f --bases ch1_logpow_theta,ch1_rel_theta,ch0_logpow_theta,ch0_logpow_alpha,ch1_logpow_gamma,ch1_rms` |
 | SHAP ranking and pruning from 39 to 6 features | `python experiments/e12_shap.py` |
 | Pre-processing variants | `python experiments/e13_build.py`, then `python experiments/e13_compare.py` |
-| Movement data (E14) | `python experiments/e14_mov_precheck.py` |
+| Movement data (E14): motion-veto pre-check | `python experiments/e14_mov_precheck.py` |
+| Movement data (E14): 6 features + movement features, e.g. EEG-module motion | `python experiments/e11_cv.py --name mov_eeg --no-artifact --bases <6 features above> --extra features_mov:eeg_` (other variants: `features_mov:chest_`, `features_mov:eeg_,chest_`, `--extra-ctx raw,ema10`) |
 | Explored alternatives (models, context, ECG, personalization) | `experiments/e1_patch.py` to `e5_final.py` (also shared code for the experiments above) and `experiments/archive/` |
 
-Models in `artifacts/`: `patch_final_6f.joblib` is the deployed 6-feature model. `patch_trainonly*.joblib` are trained by `scripts/train_trainonly.py` on the 96 training patients only, so the live-system measurements never use a model that has seen the validation patients. The other files are variants written by `e11_cv.py --name <tag>`.
+Models in `artifacts/`: `patch_final.joblib` is the deployed 6-feature model loaded by the patch (`patch_final_6f.joblib` is the same model under the name written by `e11_cv.py --name 6f`). `patch_trainonly*.joblib` are trained by `scripts/train_trainonly.py` on the 96 training patients only, so the live-system measurements never use a model that has seen the validation patients. The other files are variants written by `e11_cv.py --name <tag>`.
 
 ### System measurements
 

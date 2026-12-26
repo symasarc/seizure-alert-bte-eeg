@@ -1,0 +1,196 @@
+name,base,view,family,channel,mean_abs_shap,share,gain_share,mean_shap_seizure,mean_shap_normal,mean_shap_false_alarm
+ch1_logpow_theta|dev,ch1_logpow_theta,dev,amplitude/power,ch1 (cross-head),0.7270685,0.1098568,0.3866278026835468,0.98024017,-0.07807571,0.85009146
+ch0_logpow_alpha|dev,ch0_logpow_alpha,dev,amplitude/power,ch0 (BTE left),0.27535868,0.041605465,0.06611120978798916,0.31469238,0.027811235,0.36979562
+ch1_rel_theta|std300,ch1_rel_theta,std300,relative power,ch1 (cross-head),0.18751116,0.028332097,0.011988507643402096,0.052263055,-0.050614383,0.010208047
+ch1_logpow_alpha|std300,ch1_logpow_alpha,std300,amplitude/power,ch1 (cross-head),0.15677565,0.0236881,0.023503394477800206,0.111736946,0.03859422,0.08795519
+ch1_rms|ema10,ch1_rms,ema10,amplitude/power,ch1 (cross-head),0.15556519,0.023505203,0.022416993739711778,0.12210502,-0.0026776148,0.13584095
+ch0_logpow_theta|dev,ch0_logpow_theta,dev,amplitude/power,ch0 (BTE left),0.14767295,0.022312723,0.010700787770047078,0.15721717,-0.0121511845,0.17524937
+ch0_rel_theta|std300,ch0_rel_theta,std300,relative power,ch0 (BTE left),0.14745614,0.022279963,0.010110322019061847,-0.0016651732,-0.028481504,-0.0023439873
+ch1_complexity|std300,ch1_complexity,std300,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.14679785,0.0221805,0.012928040775612,0.01880401,0.0035056223,0.06385076
+ch1_skew|std300,ch1_skew,std300,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.1461342,0.022080224,0.01157486851954278,-0.0016078721,-0.0056662466,-0.0118467435
+ch0_line_length|raw,ch0_line_length,raw,amplitude/power,ch0 (BTE left),0.14381136,0.021729253,0.0061848969959373305,0.057986427,-0.045001026,0.035013553
+ch0_logpow_theta|z,ch0_logpow_theta,z,amplitude/power,ch0 (BTE left),0.1421474,0.021477837,0.013759996026762812,0.21809174,-0.004425514,0.18168217
+ch0_rel_delta|std300,ch0_rel_delta,std300,relative power,ch0 (BTE left),0.12993678,0.019632867,0.00631254242458596,-0.020577673,0.010143703,-0.024349203
+ch1_logpow_theta|z,ch1_logpow_theta,z,amplitude/power,ch1 (cross-head),0.12682979,0.019163415,0.01561464451167815,0.16857482,-0.018080868,0.07257983
+ch1_kurt|ema10,ch1_kurt,ema10,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.112795964,0.017042967,0.006123186332414336,-0.034396727,-0.010082941,-0.05757334
+ch1_logpow_gamma|std300,ch1_logpow_gamma,std300,amplitude/power,ch1 (cross-head),0.10627259,0.016057314,0.010872374990578445,0.052657865,-0.007897793,0.05105352
+ch0_logpow_theta|std300,ch0_logpow_theta,std300,amplitude/power,ch0 (BTE left),0.10141837,0.015323862,0.02309021925655276,0.023873791,-0.0044075507,0.037741806
+ch0_logpow_alpha|std300,ch0_logpow_alpha,std300,amplitude/power,ch0 (BTE left),0.093511164,0.014129119,0.007345375350176774,0.05832973,0.0020347084,0.051890235
+ch1_logpow_theta|std300,ch1_logpow_theta,std300,amplitude/power,ch1 (cross-head),0.09220255,0.013931394,0.005786106679775079,0.075785846,0.0057065524,0.0535683
+ch1_logpow_gamma|z,ch1_logpow_gamma,z,amplitude/power,ch1 (cross-head),0.08558802,0.012931967,0.009868066605994484,0.113850005,-0.00649409,0.10878827
+ch1_log_var|raw,ch1_log_var,raw,amplitude/power,ch1 (cross-head),0.08422249,0.012725641,0.0035500534459705496,0.080219805,-0.008927832,0.04588699
+ch1_logpow_beta|std300,ch1_logpow_beta,std300,amplitude/power,ch1 (cross-head),0.082258,0.012428816,0.006115816721834211,0.09411487,0.012193179,0.057277
+ch1_logpow_beta|dev,ch1_logpow_beta,dev,amplitude/power,ch1 (cross-head),0.08224496,0.012426846,0.00939828685930503,0.07855486,0.009792919,0.10305732
+ch0_line_length|std300,ch0_line_length,std300,amplitude/power,ch0 (BTE left),0.07780146,0.0117554525,0.010042396145470672,-0.029274309,0.0033778476,-0.00188203
+ch1_rel_theta|ema10,ch1_rel_theta,ema10,relative power,ch1 (cross-head),0.07722241,0.01166796,0.0040775450576079906,0.0037019916,-0.0027429536,-0.059039354
+ch0_complexity|std300,ch0_complexity,std300,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0744077,0.01124267,0.020177249771839278,0.0222009,0.0030975598,0.047061257
+ch1_rms|raw,ch1_rms,raw,amplitude/power,ch1 (cross-head),0.070390664,0.010635715,0.0056580960384072865,0.055723958,-0.01425392,0.03558817
+ch1_logpow_gamma|raw,ch1_logpow_gamma,raw,amplitude/power,ch1 (cross-head),0.06907106,0.010436329,0.007505157940772047,0.04641703,0.0002633369,0.045619912
+ch1_logpow_gamma|ema10,ch1_logpow_gamma,ema10,amplitude/power,ch1 (cross-head),0.06853501,0.010355333,0.0010941205276163478,-0.06306218,-0.0077216094,-0.04618245
+ch1_line_length|std300,ch1_line_length,std300,amplitude/power,ch1 (cross-head),0.068272516,0.010315672,0.010987611631438052,0.038816415,-0.006607459,0.02482474
+ch0_rel_alpha|std300,ch0_rel_alpha,std300,relative power,ch0 (BTE left),0.06733481,0.0101739885,0.00941366886886233,0.010732238,0.0015332362,0.027944086
+ch0_logpow_gamma|std300,ch0_logpow_gamma,std300,amplitude/power,ch0 (BTE left),0.06622767,0.010006704,0.005249170058674234,0.078210026,0.00319403,0.02586424
+ch1_rel_beta|std300,ch1_rel_beta,std300,relative power,ch1 (cross-head),0.06502464,0.009824932,0.0058979630036506935,0.04772248,0.0124494275,0.032895643
+ch1_rel_theta|z,ch1_rel_theta,z,relative power,ch1 (cross-head),0.06244792,0.0094356015,0.005358714694057279,0.0717934,0.00050669257,0.044979285
+ch0_kurt|std300,ch0_kurt,std300,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.06196681,0.009362908,0.0064930058611188226,-0.00061558746,0.005806485,0.0070589804
+xcorr|ema10,xcorr,ema10,xcorr,both,0.05810875,0.008779973,0.007005157482968621,0.02033448,0.020467121,0.02698571
+ch1_logpow_delta|raw,ch1_logpow_delta,raw,amplitude/power,ch1 (cross-head),0.057985634,0.00876137,0.004237567544781629,0.039087098,-0.0075627537,0.029107604
+ch1_logpow_beta|raw,ch1_logpow_beta,raw,amplitude/power,ch1 (cross-head),0.057741914,0.008724545,0.001874283716906965,0.057499036,0.0089273425,0.04229555
+ch0_kurt|ema10,ch0_kurt,ema10,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.056469467,0.008532284,0.001207004402191218,-0.03481111,-0.006612794,-0.030056184
+ch1_logpow_alpha|raw,ch1_logpow_alpha,raw,amplitude/power,ch1 (cross-head),0.05633381,0.008511787,0.009339922805119333,0.066049874,0.0047439565,0.02960769
+ch0_rel_gamma|std300,ch0_rel_gamma,std300,relative power,ch0 (BTE left),0.05628286,0.008504088,0.0056875130060461895,-0.012702679,-0.0077462955,-0.004734361
+ch0_logpow_beta|z,ch0_logpow_beta,z,amplitude/power,ch0 (BTE left),0.055663344,0.008410483,0.0048087074489441715,0.054215364,-0.0013114415,0.06471245
+ch0_logpow_beta|std300,ch0_logpow_beta,std300,amplitude/power,ch0 (BTE left),0.05485909,0.008288964,0.0035043616539907714,0.048402004,0.004030302,0.035639122
+ch0_skew|std300,ch0_skew,std300,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.053382374,0.008065838,0.008699703961716241,-0.0004391087,0.0035983827,-0.0052078506
+ch1_logpow_delta|std300,ch1_logpow_delta,std300,amplitude/power,ch1 (cross-head),0.052359134,0.007911231,0.0044536578858410635,0.00081256585,0.01951985,-0.001408467
+ch0_logpow_theta|ema10,ch0_logpow_theta,ema10,amplitude/power,ch0 (BTE left),0.049140017,0.007424837,0.00304313190087797,-0.055195894,-0.00032754746,-0.01585267
+ch1_zcr|std300,ch1_zcr,std300,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.046107784,0.00696668,0.004030271207336692,0.020021057,0.0076550962,0.018005764
+ch0_logpow_delta|ema10,ch0_logpow_delta,ema10,amplitude/power,ch0 (BTE left),0.04557805,0.0068866396,0.0016959275692188746,0.02000951,-0.01838053,0.018250879
+ch1_kurt|dev,ch1_kurt,dev,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.043935254,0.0066384203,0.0016119740670073313,0.010045604,-0.0028029762,0.010443286
+ch1_kurt|std300,ch1_kurt,std300,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.04381996,0.006621,0.003460933826799871,0.016983813,0.010346066,0.027046695
+ch0_logpow_beta|raw,ch0_logpow_beta,raw,amplitude/power,ch0 (BTE left),0.041915406,0.0063332305,0.0021518717588402112,0.015680533,-0.01729873,0.0011148355
+xcorr|std300,xcorr,std300,xcorr,both,0.041887783,0.006329057,0.004935737117796037,-0.013455776,-0.0006303831,0.0067243273
+ch0_sef|std300,ch0_sef,std300,sef,ch0 (BTE left),0.04184364,0.006322387,0.003277003127340802,0.00890652,0.0015701292,0.026084172
+ch1_rel_theta|dev,ch1_rel_theta,dev,relative power,ch1 (cross-head),0.040040307,0.0060499115,0.005798601263252398,0.024876343,-0.006651223,0.050035354
+ch0_rel_beta|z,ch0_rel_beta,z,relative power,ch0 (BTE left),0.03896513,0.0058874567,0.0038533950530225468,0.046748366,-0.0017873857,0.043112215
+ch0_rel_theta|z,ch0_rel_theta,z,relative power,ch0 (BTE left),0.038468372,0.005812399,0.0025636205894929817,0.015192737,-7.954349e-05,0.008585717
+ch1_sef|std300,ch1_sef,std300,sef,ch1 (cross-head),0.03647364,0.005511004,0.0027559880369537053,-0.012402253,-0.008761504,-0.0025670035
+ch1_zcr|ema10,ch1_zcr,ema10,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.036275737,0.0054811016,0.001363223960571147,0.00377001,-0.0042275186,0.0060314233
+ch1_line_length|raw,ch1_line_length,raw,amplitude/power,ch1 (cross-head),0.034728557,0.00524733,0.0031184428022386097,0.03339071,0.002755852,0.021174481
+ch0_rms|std300,ch0_rms,std300,amplitude/power,ch0 (BTE left),0.034312185,0.0051844176,0.003392749458491885,-0.013837707,-0.0033182949,-0.011630163
+ch1_rms|std300,ch1_rms,std300,amplitude/power,ch1 (cross-head),0.034062147,0.005146638,0.0053981445889137785,0.0018013846,-0.006913148,0.0026228917
+ch0_logpow_gamma|ema10,ch0_logpow_gamma,ema10,amplitude/power,ch0 (BTE left),0.032770246,0.0049514375,0.0022583130280878624,-0.012399392,0.015879154,-0.0006495673
+ch1_rel_beta|z,ch1_rel_beta,z,relative power,ch1 (cross-head),0.031022256,0.004687324,0.0017664487848654045,0.024438735,-0.0004048665,0.025431959
+ch0_logpow_gamma|dev,ch0_logpow_gamma,dev,amplitude/power,ch0 (BTE left),0.03013471,0.00455322,0.0017446737965737754,0.046630885,-0.0020281798,0.013145639
+ch0_kurt|dev,ch0_kurt,dev,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.02976355,0.0044971392,0.0014472194304832385,-0.006437897,-0.0023254608,-0.014784625
+ch1_log_var|std300,ch1_log_var,std300,amplitude/power,ch1 (cross-head),0.029252667,0.004419947,0.002452100518445716,0.005874795,-0.0036108752,0.009033257
+ch1_rel_delta|std300,ch1_rel_delta,std300,relative power,ch1 (cross-head),0.029169293,0.00440735,0.005149144441890401,0.013524423,0.0043955348,0.005443235
+ch1_logpow_delta|z,ch1_logpow_delta,z,amplitude/power,ch1 (cross-head),0.028722983,0.0043399143,0.00131534487319633,0.042867124,-0.00093574263,0.023278482
+ch1_logpow_alpha|dev,ch1_logpow_alpha,dev,amplitude/power,ch1 (cross-head),0.02848715,0.004304281,0.0018113861854167973,0.034813132,0.006291254,0.041364104
+ch0_rel_beta|std300,ch0_rel_beta,std300,relative power,ch0 (BTE left),0.02797757,0.0042272857,0.003684339735439525,0.0008253892,0.004645948,0.0044491733
+ch0_rms|raw,ch0_rms,raw,amplitude/power,ch0 (BTE left),0.027865352,0.00421033,0.0005083815155279601,0.021167189,-0.0016339754,0.011615715
+ch1_logpow_theta|ema10,ch1_logpow_theta,ema10,amplitude/power,ch1 (cross-head),0.025105242,0.00379329,0.0030088504715532044,0.022198653,-0.001059284,0.010123667
+ch0_logpow_beta|ema10,ch0_logpow_beta,ema10,amplitude/power,ch0 (BTE left),0.023985403,0.0036240872,0.0018649236984274711,-0.011076869,0.0007825601,-0.0047215717
+ch1_rel_beta|dev,ch1_rel_beta,dev,relative power,ch1 (cross-head),0.023892086,0.0036099874,0.001837016455622828,0.016617924,0.004491388,0.016024677
+ch1_kurt|z,ch1_kurt,z,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0230597,0.0034842175,0.0014578273466573095,0.0018434579,-0.00017759415,0.01074292
+ch1_complexity|ema10,ch1_complexity,ema10,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.02296462,0.0034698513,0.001091034585697705,0.0031388076,-0.00031940214,0.004608775
+ch1_mobility|ema10,ch1_mobility,ema10,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.02294072,0.0034662401,0.0010198953286807966,0.0010048937,-0.0027271316,0.0030552319
+ch1_logpow_theta|raw,ch1_logpow_theta,raw,amplitude/power,ch1 (cross-head),0.022902742,0.003460502,0.0007776660353711161,0.025500532,-0.0018730229,0.005299929
+ch1_line_length|z,ch1_line_length,z,amplitude/power,ch1 (cross-head),0.022442171,0.0033909117,0.0005994018133253271,0.0285615,-0.0007733488,0.0015793638
+ch0_rel_delta|z,ch0_rel_delta,z,relative power,ch0 (BTE left),0.022011952,0.0033259075,0.0012585330653713995,0.01640537,0.0006107421,0.020152092
+ch1_rel_delta|z,ch1_rel_delta,z,relative power,ch1 (cross-head),0.021105718,0.0031889796,0.008883579586260367,0.015480337,1.0130144e-05,0.023529978
+ch1_logpow_delta|ema10,ch1_logpow_delta,ema10,amplitude/power,ch1 (cross-head),0.020169297,0.0030474907,0.002362324639179842,0.010336736,0.002082605,0.011074062
+ch1_rel_gamma|std300,ch1_rel_gamma,std300,relative power,ch1 (cross-head),0.02011591,0.003039424,0.005327077248801272,0.008217574,0.0057703345,0.013973287
+ch0_complexity|dev,ch0_complexity,dev,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.019867621,0.0030019088,0.0014528840192079872,0.010719382,0.00034534407,0.012183301
+ch0_logpow_delta|std300,ch0_logpow_delta,std300,amplitude/power,ch0 (BTE left),0.019584194,0.0029590842,0.0024990752837642247,0.0041865516,0.002806218,0.0008469769
+ch1_sef|z,ch1_sef,z,sef,ch1 (cross-head),0.019373484,0.0029272467,0.0021759020305804518,0.01753557,0.00090494566,0.022083348
+ch0_logpow_alpha|ema10,ch0_logpow_alpha,ema10,amplitude/power,ch0 (BTE left),0.019247295,0.0029081802,0.003429282280282874,-0.010226817,0.003434837,-0.00060436904
+ch1_line_length|dev,ch1_line_length,dev,amplitude/power,ch1 (cross-head),0.01861442,0.0028125558,0.007179373540192053,0.003973811,-0.0019243525,0.00505622
+ch1_rel_alpha|std300,ch1_rel_alpha,std300,relative power,ch1 (cross-head),0.018033369,0.0027247614,0.005905822338386392,-0.0005500356,0.0009205527,0.0011062999
+ch1_logpow_alpha|z,ch1_logpow_alpha,z,amplitude/power,ch1 (cross-head),0.017050277,0.0025762208,0.0012904009684966708,0.02399219,-0.0004969195,0.015643705
+ch0_rel_alpha|z,ch0_rel_alpha,z,relative power,ch0 (BTE left),0.016004566,0.0024182184,0.0003846342122019952,0.0069689597,0.00069166074,0.0068299165
+ch1_rel_gamma|dev,ch1_rel_gamma,dev,relative power,ch1 (cross-head),0.015787495,0.00238542,0.00111811659942015,0.0076402444,5.2183827e-06,0.0048410567
+ch0_rel_theta|dev,ch0_rel_theta,dev,relative power,ch0 (BTE left),0.015327512,0.0023159187,0.006504958594530525,0.006564349,0.00020703141,0.014175451
+ch0_log_var|std300,ch0_log_var,std300,amplitude/power,ch0 (BTE left),0.015236107,0.0023021076,0.0017335540126728287,-0.004969146,-0.0064741797,-0.0056774374
+ch0_logpow_theta|raw,ch0_logpow_theta,raw,amplitude/power,ch0 (BTE left),0.014789867,0.002234683,0.0013606126569676033,0.011584437,0.0018731764,0.0023881956
+ch1_rel_gamma|z,ch1_rel_gamma,z,relative power,ch1 (cross-head),0.014559497,0.002199875,0.000775987762836268,0.0034353987,0.00091836066,0.0051393993
+ch1_line_length|ema10,ch1_line_length,ema10,amplitude/power,ch1 (cross-head),0.014186482,0.0021435139,0.0006747705066616035,-0.02141663,-7.4741292e-06,-0.0075972294
+ch1_logpow_delta|dev,ch1_logpow_delta,dev,amplitude/power,ch1 (cross-head),0.014185771,0.0021434065,0.0008984192656180772,0.012397532,3.904638e-06,0.01081298
+ch0_rel_theta|ema10,ch0_rel_theta,ema10,relative power,ch0 (BTE left),0.013954992,0.002108537,0.0009196598923284426,0.0030177056,-0.00043329145,-0.00762242
+ch0_zcr|ema10,ch0_zcr,ema10,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.013157635,0.0019880598,0.0002992692016933768,-0.008984698,-0.0010246293,-0.0056623323
+ch1_rel_gamma|ema10,ch1_rel_gamma,ema10,relative power,ch1 (cross-head),0.01305769,0.0019729587,0.0011065136710053803,0.0083212275,0.002640156,0.0061555216
+ch0_rel_delta|ema10,ch0_rel_delta,ema10,relative power,ch0 (BTE left),0.012670871,0.0019145119,0.0011227342204021453,0.0012515946,0.0015952708,0.0043474087
+ch1_kurt|raw,ch1_kurt,raw,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.012335657,0.0018638626,0.00012419503137965895,-0.0036908237,-0.001028767,-0.003106117
+ch1_rel_alpha|z,ch1_rel_alpha,z,relative power,ch1 (cross-head),0.012296757,0.0018579849,0.0007169082175789521,0.007611874,0.00052181375,0.010952564
+ch1_mobility|std300,ch1_mobility,std300,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.012129947,0.0018327807,0.0013640119271066823,-0.0035128796,-0.003298141,-0.002365121
+ch0_skew|ema10,ch0_skew,ema10,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.011755816,0.0017762512,0.0011773565979986348,-0.0029340908,-6.3696934e-05,-0.001899051
+ch1_logpow_gamma|dev,ch1_logpow_gamma,dev,amplitude/power,ch1 (cross-head),0.011500982,0.0017377469,0.00023249602926782176,0.021493318,0.00036555761,0.005509605
+ch1_logpow_beta|z,ch1_logpow_beta,z,amplitude/power,ch1 (cross-head),0.011115977,0.0016795744,0.0015076081114389656,0.011226415,0.0010189782,0.010558765
+ch0_sef|z,ch0_sef,z,sef,ch0 (BTE left),0.011000968,0.001662197,0.0010081101583901972,0.009808979,-8.018343e-05,0.012763084
+ch0_zcr|std300,ch0_zcr,std300,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.010308426,0.001557557,0.0007768524887031917,-0.0051551643,-0.002693493,-0.0067013833
+ch0_mobility|ema10,ch0_mobility,ema10,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.009774031,0.0014768124,0.0006300920741825423,-0.00096504367,-0.0020309745,4.561661e-05
+ch0_logpow_gamma|z,ch0_logpow_gamma,z,amplitude/power,ch0 (BTE left),0.009533951,0.0014405374,0.00030196569982370437,0.014344586,-0.0005946055,0.01058722
+ch0_mobility|std300,ch0_mobility,std300,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.008964217,0.0013544532,0.0017683915305973007,0.00579772,0.006104479,0.008346339
+ch1_logpow_alpha|ema10,ch1_logpow_alpha,ema10,amplitude/power,ch1 (cross-head),0.007763508,0.0011730313,0.0006147277491875323,-0.0028986123,0.0035810545,-0.0030006436
+ch0_rel_alpha|ema10,ch0_rel_alpha,ema10,relative power,ch0 (BTE left),0.007693819,0.0011625016,0.009357698583016652,0.0031340313,0.0018412363,0.002987777
+ch0_line_length|ema10,ch0_line_length,ema10,amplitude/power,ch0 (BTE left),0.0073958733,0.0011174834,0.0004003234862954975,-0.0022962373,0.00015621578,-0.0013310397
+xcorr|raw,xcorr,raw,xcorr,both,0.0073610465,0.0011122212,0.00037079181041303706,-0.00070346927,0.0009266415,-0.001375342
+ch1_logpow_beta|ema10,ch1_logpow_beta,ema10,amplitude/power,ch1 (cross-head),0.007213222,0.0010898856,0.0013937427862590916,-0.002479149,-0.00059207535,-0.0037253797
+ch1_rms|z,ch1_rms,z,amplitude/power,ch1 (cross-head),0.0070032636,0.0010581618,0.0012513685739394653,-0.0015606289,1.6555022e-07,-0.00618322
+ch1_log_var|dev,ch1_log_var,dev,amplitude/power,ch1 (cross-head),0.006933121,0.0010475636,0.0008353340486635808,0.0023619225,4.120506e-05,-0.0031346064
+ch0_zcr|dev,ch0_zcr,dev,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.00598489,0.00090429006,0.0005651029171818135,0.0020051124,0.0008170917,-0.0024790515
+ch0_complexity|ema10,ch0_complexity,ema10,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.00591992,0.0008944734,0.0011571217665677508,0.0021882886,-0.000102031794,0.0034063947
+ch0_rms|z,ch0_rms,z,amplitude/power,ch0 (BTE left),0.0055748275,0.0008423315,0.001247238783690957,0.0023309053,0.00079977285,0.0038813534
+ch0_log_var|raw,ch0_log_var,raw,amplitude/power,ch0 (BTE left),0.00551205,0.0008328461,0.00022785998055536907,0.0023784132,-0.0035152102,-0.0010159647
+ch1_zcr|dev,ch1_zcr,dev,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.005326581,0.0008048226,0.0001485953298647169,0.0021103774,0.0005119159,0.002102143
+ch0_line_length|z,ch0_line_length,z,amplitude/power,ch0 (BTE left),0.0050158976,0.0007578797,0.00017755777679818988,0.005886903,-0.00016632084,0.0032455674
+ch0_log_var|ema10,ch0_log_var,ema10,amplitude/power,ch0 (BTE left),0.0046213823,0.0006982702,0.0005225634410319217,-0.0034406413,3.5508197e-05,-0.00023207568
+ch0_logpow_alpha|z,ch0_logpow_alpha,z,amplitude/power,ch0 (BTE left),0.0044660615,0.00067480194,0.0011027165550174774,0.0027142712,0.00077405875,0.0044869077
+ch0_log_var|dev,ch0_log_var,dev,amplitude/power,ch0 (BTE left),0.0044483263,0.00067212223,0.00028984236434844877,0.0015931976,-0.0005713813,0.00041789952
+ch0_rms|dev,ch0_rms,dev,amplitude/power,ch0 (BTE left),0.0036929396,0.00055798667,0.00022376199033080415,0.0014712928,0.0016118496,0.0024878024
+ch0_rel_delta|dev,ch0_rel_delta,dev,relative power,ch0 (BTE left),0.0031854091,0.00048130107,0.00020470761289977468,0.0019149625,-0.00013248254,0.0013727373
+ch1_log_var|ema10,ch1_log_var,ema10,amplitude/power,ch1 (cross-head),0.0027921959,0.0004218883,0.0005718299807762042,0.0010055706,0.00031730134,0.0016972403
+ch0_skew|dev,ch0_skew,dev,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.002326795,0.0003515683,0.00011510803963148907,0.00090188906,0.00021721916,0.00034634344
+ch0_kurt|z,ch0_kurt,z,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0013632318,0.00020597823,0.0001229123562549073,0.0010521472,0.0010545832,0.0010739706
+ch0_rel_gamma|ema10,ch0_rel_gamma,ema10,relative power,ch0 (BTE left),0.0012569559,0.00018992042,0.00018616586056445552,0.00011944719,-0.00025153547,-0.0003486397
+ch0_complexity|z,ch0_complexity,z,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0011673498,0.00017638133,0.00048264998984229627,0.00064983545,0.00015464802,0.0013835442
+ch1_log_var|z,ch1_log_var,z,amplitude/power,ch1 (cross-head),0.0011567948,0.00017478653,0.00011358797197908205,0.00115064,0.000365359,0.0012421282
+xcorr|dev,xcorr,dev,xcorr,both,0.0010756952,0.00016253273,7.464650428402769e-05,0.00052267686,0.00032550705,0.0010143749
+ch1_skew|z,ch1_skew,z,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.00075247535,0.00011369566,0.00010153909532737972,-6.639957e-05,-9.5613585e-05,0.00017983759
+ch1_sef|ema10,ch1_sef,ema10,sef,ch1 (cross-head),0.00050912757,7.6926895e-05,0.0005147971537911116,-3.5070883e-05,0.00045009947,-2.5722813e-05
+ch0_logpow_beta|dev,ch0_logpow_beta,dev,amplitude/power,ch0 (BTE left),0.0004263075,6.441316e-05,0.00020380022823324127,0.00048150425,0.00022099286,0.0006438778
+ch0_sef|ema10,ch0_sef,ema10,sef,ch0 (BTE left),0.000100868274,1.5240746e-05,0.00014937630020564236,-3.9414157e-05,5.86638e-05,1.8378703e-05
+ch1_mobility|raw,ch1_mobility,raw,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_complexity|raw,ch1_complexity,raw,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_mobility|raw,ch0_mobility,raw,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_rel_beta|raw,ch1_rel_beta,raw,relative power,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_logpow_gamma|raw,ch0_logpow_gamma,raw,amplitude/power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_logpow_alpha|raw,ch0_logpow_alpha,raw,amplitude/power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_sef|raw,ch0_sef,raw,sef,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_rel_gamma|raw,ch0_rel_gamma,raw,relative power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_rel_beta|raw,ch0_rel_beta,raw,relative power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_rel_alpha|raw,ch0_rel_alpha,raw,relative power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_rel_theta|raw,ch0_rel_theta,raw,relative power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_rel_delta|raw,ch0_rel_delta,raw,relative power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_rel_theta|raw,ch1_rel_theta,raw,relative power,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_rel_alpha|raw,ch1_rel_alpha,raw,relative power,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_skew|raw,ch1_skew,raw,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_rel_delta|raw,ch1_rel_delta,raw,relative power,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_zcr|raw,ch1_zcr,raw,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_complexity|raw,ch0_complexity,raw,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_skew|raw,ch0_skew,raw,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_kurt|raw,ch0_kurt,raw,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_logpow_delta|raw,ch0_logpow_delta,raw,amplitude/power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_zcr|raw,ch0_zcr,raw,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_skew|ema10,ch1_skew,ema10,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_rel_beta|ema10,ch0_rel_beta,ema10,relative power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_rel_gamma|raw,ch1_rel_gamma,raw,relative power,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_sef|raw,ch1_sef,raw,sef,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_rms|ema10,ch0_rms,ema10,amplitude/power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_sef|dev,ch1_sef,dev,sef,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_log_var|z,ch0_log_var,z,amplitude/power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_mobility|z,ch0_mobility,z,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_skew|z,ch0_skew,z,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_logpow_delta|z,ch0_logpow_delta,z,amplitude/power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_zcr|z,ch0_zcr,z,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_complexity|dev,ch1_complexity,dev,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_rel_beta|dev,ch0_rel_beta,dev,relative power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_rel_alpha|dev,ch0_rel_alpha,dev,relative power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_sef|dev,ch0_sef,dev,sef,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_rel_gamma|dev,ch0_rel_gamma,dev,relative power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_mobility|dev,ch0_mobility,dev,shape (zcr/hjorth/skew/kurt),ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_line_length|dev,ch0_line_length,dev,amplitude/power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_rel_alpha|ema10,ch1_rel_alpha,ema10,relative power,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch0_logpow_delta|dev,ch0_logpow_delta,dev,amplitude/power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_rel_delta|ema10,ch1_rel_delta,ema10,relative power,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_rel_beta|ema10,ch1_rel_beta,ema10,relative power,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_rel_delta|dev,ch1_rel_delta,dev,relative power,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_rel_alpha|dev,ch1_rel_alpha,dev,relative power,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_skew|dev,ch1_skew,dev,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_rms|dev,ch1_rms,dev,amplitude/power,ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_mobility|dev,ch1_mobility,dev,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+xcorr|z,xcorr,z,xcorr,both,0.0,0.0,0.0,0.0,0.0,0.0
+ch0_rel_gamma|z,ch0_rel_gamma,z,relative power,ch0 (BTE left),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_complexity|z,ch1_complexity,z,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_zcr|z,ch1_zcr,z,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0
+ch1_mobility|z,ch1_mobility,z,shape (zcr/hjorth/skew/kurt),ch1 (cross-head),0.0,0.0,0.0,0.0,0.0,0.0

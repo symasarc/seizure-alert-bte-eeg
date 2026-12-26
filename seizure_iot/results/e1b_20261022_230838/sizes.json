@@ -1,0 +1,22 @@
+{
+ "lgbm_base": {
+  "nodes": 2900,
+  "fit_s": 6.8,
+  "predict_s": 8.2
+ },
+ "lgbm_big": {
+  "nodes": 18300,
+  "fit_s": 18.7,
+  "predict_s": 24.6
+ },
+ "rf": {
+  "nodes": 132270,
+  "fit_s": 401.7,
+  "predict_s": 33.6
+ },
+ "extratrees": {
+  "nodes": 61028,
+  "fit_s": 181.2,
+  "predict_s": 53.1
+ }
+}

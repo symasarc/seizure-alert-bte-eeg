@@ -1,0 +1,156 @@
+{
+ "seed": 0,
+ "signal": {
+  "fs": 256,
+  "band": [
+   0.5,
+   40
+  ],
+  "notch_seizeit2": 50,
+  "notch_chbmit": 60,
+  "filter_order": 4
+ },
+ "window": {
+  "length_s": 4,
+  "hop_s": 1
+ },
+ "split": {
+  "seizeit2": {
+   "train": [
+    1,
+    96
+   ],
+   "val": [
+    97,
+    125
+   ]
+  }
+ },
+ "chbmit": {
+  "channels": [
+   "F7-T7",
+   "F8-T8"
+  ]
+ },
+ "features": {
+  "bands": {
+   "delta": [
+    0.5,
+    4
+   ],
+   "theta": [
+    4,
+    8
+   ],
+   "alpha": [
+    8,
+    13
+   ],
+   "beta": [
+    13,
+    30
+   ],
+   "gamma": [
+    30,
+    40
+   ]
+  },
+  "sef": 0.9
+ },
+ "alarm": {
+  "refractory_s": 60,
+  "rule": "ours",
+  "rules": {
+   "ours": {
+    "k": 3,
+    "n": 4
+   },
+   "seizeit2": {
+    "k": 8,
+    "n": 10
+   }
+  }
+ },
+ "scoring": {
+  "szcore": {
+   "pre_s": 30,
+   "post_s": 60,
+   "merge_s": 90,
+   "max_len_s": 300
+  },
+  "curve_max_mean_event_s": 300
+ },
+ "patch": {
+  "lgbm": {
+   "n_estimators": 100,
+   "num_leaves": 15,
+   "learning_rate": 0.1,
+   "n_jobs": 8,
+   "pos_weight": "balanced"
+  },
+  "calibration_min": 60,
+  "gate": {
+   "lo": 13.0,
+   "hi": 150.0
+  },
+  "mcu": {
+   "threshold_b": 4,
+   "feature_b": 2,
+   "child_b": 2,
+   "leaf_b": 4
+  }
+ },
+ "e1": {
+  "neg_ratio": 50,
+  "cv_folds": 5,
+  "rules": [
+   "ours",
+   "seizeit2"
+  ],
+  "subject_norm": [
+   false,
+   true
+  ],
+  "montage": [
+   false,
+   true
+  ],
+  "gate": [
+   false,
+   true
+  ],
+  "sens_targets": [
+   0.6,
+   0.7,
+   0.8
+  ],
+  "fixed_threshold": 0.5,
+  "best_target": 0.7,
+  "thr_grid": {
+   "lo": 0.02,
+   "hi": 0.98,
+   "step": 0.02,
+   "extra": [
+    0.99,
+    0.995,
+    0.998
+   ]
+  },
+  "curve_fa_sens": [
+   0.5,
+   0.6,
+   0.7,
+   0.8
+  ],
+  "refs": {
+   "SVM": {
+    "sens": 0.711,
+    "fa_per_h": 11.0
+   },
+   "ChronoNet": {
+    "sens": 0.842,
+    "fa_per_h": 100.5
+   }
+  }
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "best": {
+  "variant": "8-of-10|sn=0|mt=1|gate=0",
+  "rule": "8-of-10",
+  "sn": 0,
+  "mt": 1,
+  "gate": 0,
+  "op": "oof0.7",
+  "thr": 0.82,
+  "oof_sens": 0.7,
+  "oof_fa_per_h": 5.7471150848014805,
+  "sens": 0.15,
+  "fa_per_h": 1.3262542480199078,
+  "fa_per_24h": 31.830101952477786,
+  "sz_sens": 0.2,
+  "sz_prec": 0.013937282229965157,
+  "sz_f1": 0.026058631921824105,
+  "sz_fa_per_24h": 15.450975733364,
+  "sz_median_latency_s": 46.5,
+  "auroc": 0.8467697009837404,
+  "aupr": 0.0030951092406290262
+ },
+ "thresholds": {
+  "oof0.6": 0.82,
+  "oof0.7": 0.82,
+  "oof0.8": 0.42,
+  "fixed": 0.5
+ },
+ "fa_at_sens": {
+  "0.5": 15.63979066061212,
+  "0.6": 20.1645242786423,
+  "0.7": 35.03540595841269,
+  "0.8": 35.03540595841269
+ },
+ "matched_svm": {
+  "variant": "8-of-10|sn=0|mt=1|gate=0",
+  "split": "val",
+  "thr": 0.02,
+  "sens": 0.85,
+  "fa_per_h": 35.03540595841269,
+  "fa_per_24h": 840.8497430019045
+ },
+ "breakdown": {
+  "any_overlap": {
+   "vigilance": {
+    "asleep": {
+     "n": 15,
+     "detected": 1,
+     "rate": 0.06666666666666667
+    },
+    "awake": {
+     "n": 5,
+     "detected": 2,
+     "rate": 0.4
+    }
+   },
+   "sz_group": {
+    "FBTC": {
+     "n": 1,
+     "detected": 1,
+     "rate": 1.0
+    },
+    "FIA": {
+     "n": 8,
+     "detected": 2,
+     "rate": 0.25
+    },
+    "OTHER": {
+     "n": 11,
+     "detected": 0,
+     "rate": 0.0
+    }
+   }
+  },
+  "szcore": {
+   "vigilance": {
+    "asleep": {
+     "n": 15,
+     "detected": 1,
+     "rate": 0.06666666666666667
+    },
+    "awake": {
+     "n": 5,
+     "detected": 3,
+     "rate": 0.6
+    }
+   },
+   "sz_group": {
+    "FBTC": {
+     "n": 1,
+     "detected": 1,
+     "rate": 1.0
+    },
+    "FIA": {
+     "n": 8,
+     "detected": 3,
+     "rate": 0.375
+    },
+    "OTHER": {
+     "n": 11,
+     "detected": 0,
+     "rate": 0.0
+    }
+   }
+  }
+ },
+ "size": {
+  "n_trees": 100,
+  "n_nodes": 2900,
+  "n_leaves": 1500,
+  "joblib_bytes": 193259,
+  "mcu_bytes_est": 20000,
+  "mcu_assumption": "10 B/internal node (4 thr + 2 feat + 2x2 child), 4 B/leaf value"
+ },
+ "top_features": [
+  {
+   "feature": "ch1_logpow_theta",
+   "gain": 0.606730546271759
+  },
+  {
+   "feature": "ch1_log_var",
+   "gain": 0.07633446630887884
+  },
+  {
+   "feature": "ch1_line_length",
+   "gain": 0.0536710360518679
+  },
+  {
+   "feature": "montage_left",
+   "gain": 0.04607117318080418
+  },
+  {
+   "feature": "ch1_logpow_beta",
+   "gain": 0.032719537091673266
+  },
+  {
+   "feature": "ch0_logpow_theta",
+   "gain": 0.02398550367203195
+  },
+  {
+   "feature": "xcorr",
+   "gain": 0.020569941798196892
+  },
+  {
+   "feature": "ch1_kurt",
+   "gain": 0.019688208001690213
+  },
+  {
+   "feature": "ch0_line_length",
+   "gain": 0.01186091602405001
+  },
+  {
+   "feature": "ch1_mobility",
+   "gain": 0.009895310505631031
+  },
+  {
+   "feature": "ch0_logpow_alpha",
+   "gain": 0.007594225206683953
+  },
+  {
+   "feature": "ch0_rms",
+   "gain": 0.007386859006298076
+  },
+  {
+   "feature": "ch0_logpow_beta",
+   "gain": 0.006428905825797806
+  },
+  {
+   "feature": "ch0_mobility",
+   "gain": 0.005382261383818069
+  },
+  {
+   "feature": "ch1_logpow_alpha",
+   "gain": 0.0053154454431790215
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "lgbm_base": {
+  "time_s": 64.0,
+  "ctx_gain_share": 0.0
+ },
+ "lgbm_ctx": {
+  "time_s": 83.2,
+  "ctx_gain_share": 0.9823533630904888
+ },
+ "et_base": {
+  "time_s": 254.2,
+  "ctx_gain_share": 0.0
+ },
+ "et_ctx": {
+  "time_s": 421.5,
+  "ctx_gain_share": 0.9039873371852336
+ }
+}

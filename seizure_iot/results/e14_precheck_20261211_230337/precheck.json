@@ -1,0 +1,169 @@
+{
+ "source": "e11_cv_6f_20261114_162840",
+ "thresholds": [
+  0.62,
+  0.64,
+  0.6,
+  0.62,
+  0.6
+ ],
+ "n_recordings": 188,
+ "subjects": [
+  "sub-097",
+  "sub-098",
+  "sub-099",
+  "sub-100",
+  "sub-101",
+  "sub-102",
+  "sub-103",
+  "sub-104",
+  "sub-105",
+  "sub-106",
+  "sub-107",
+  "sub-125"
+ ],
+ "background_hours": 1190.4141666666667,
+ "n_events": 13828,
+ "n_false": 13794,
+ "n_true_events": 34,
+ "n_seizures": 55,
+ "n_seizures_detected": 30,
+ "levels": {
+  "acc": {
+   "bg_percentiles": {
+    "50": -7.068457126617432,
+    "75": -5.449687719345093,
+    "90": -3.505192995071411,
+    "95": -3.2220022678375244
+   },
+   "false_alarms": {
+    "n": 13794,
+    "median": -6.2739551067352295,
+    "frac_above_p75": 0.33152095113817603,
+    "frac_above_p90": 0.11425257358271712
+   },
+   "true_alarms": {
+    "n": 34,
+    "median": -5.171397686004639,
+    "frac_above_p75": 0.5294117647058824,
+    "frac_above_p90": 0.14705882352941177
+   },
+   "seizure_onsets": {
+    "n": 55,
+    "median": -7.020759105682373,
+    "frac_above_p75": 0.2727272727272727,
+    "frac_above_p90": 0.01818181818181818
+   },
+   "veto": [
+    {
+     "bg_percentile": 50,
+     "threshold": -7.068457126617432,
+     "false_removed": 9110,
+     "false_total": 13794,
+     "true_events_vetoed": 29,
+     "true_events_total": 34,
+     "seizures_lost": 25,
+     "seizures_detected": 30
+    },
+    {
+     "bg_percentile": 75,
+     "threshold": -5.449687719345093,
+     "false_removed": 4573,
+     "false_total": 13794,
+     "true_events_vetoed": 18,
+     "true_events_total": 34,
+     "seizures_lost": 16,
+     "seizures_detected": 30
+    },
+    {
+     "bg_percentile": 90,
+     "threshold": -3.505192995071411,
+     "false_removed": 1576,
+     "false_total": 13794,
+     "true_events_vetoed": 5,
+     "true_events_total": 34,
+     "seizures_lost": 3,
+     "seizures_detected": 30
+    },
+    {
+     "bg_percentile": 95,
+     "threshold": -3.2220022678375244,
+     "false_removed": 1058,
+     "false_total": 13794,
+     "true_events_vetoed": 3,
+     "true_events_total": 34,
+     "seizures_lost": 1,
+     "seizures_detected": 30
+    }
+   ]
+  },
+  "gyr": {
+   "bg_percentiles": {
+    "50": -6.323670412675332,
+    "75": -4.820665730916399,
+    "90": -3.956208090202802,
+    "95": -3.5277893880461364
+   },
+   "false_alarms": {
+    "n": 10309,
+    "median": -5.179665816043487,
+    "frac_above_p75": 0.4112911048598312,
+    "frac_above_p90": 0.19148317004559123
+   },
+   "true_alarms": {
+    "n": 18,
+    "median": -4.988923658412426,
+    "frac_above_p75": 0.4444444444444444,
+    "frac_above_p90": 0.16666666666666666
+   },
+   "seizure_onsets": {
+    "n": 28,
+    "median": -6.479817938161568,
+    "frac_above_p75": 0.2857142857142857,
+    "frac_above_p90": 0.10714285714285714
+   },
+   "veto": [
+    {
+     "bg_percentile": 50,
+     "threshold": -6.323670412675332,
+     "false_removed": 7204,
+     "false_total": 10309,
+     "true_events_vetoed": 14,
+     "true_events_total": 18,
+     "seizures_lost": 12,
+     "seizures_detected": 30
+    },
+    {
+     "bg_percentile": 75,
+     "threshold": -4.820665730916399,
+     "false_removed": 4240,
+     "false_total": 10309,
+     "true_events_vetoed": 8,
+     "true_events_total": 18,
+     "seizures_lost": 7,
+     "seizures_detected": 30
+    },
+    {
+     "bg_percentile": 90,
+     "threshold": -3.956208090202802,
+     "false_removed": 1974,
+     "false_total": 10309,
+     "true_events_vetoed": 3,
+     "true_events_total": 18,
+     "seizures_lost": 3,
+     "seizures_detected": 30
+    },
+    {
+     "bg_percentile": 95,
+     "threshold": -3.5277893880461364,
+     "false_removed": 1006,
+     "false_total": 10309,
+     "true_events_vetoed": 1,
+     "true_events_total": 18,
+     "seizures_lost": 1,
+     "seizures_detected": 30
+    }
+   ]
+  }
+ }
+}

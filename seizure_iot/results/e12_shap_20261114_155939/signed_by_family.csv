@@ -1,0 +1,7 @@
+family,seizure,normal,false_alarm
+amplitude/power,3.393,-0.113,2.885
+relative power,0.383,-0.045,0.286
+sef,0.024,-0.006,0.058
+shape (zcr/hjorth/skew/kurt),0.02,-0.002,0.085
+xcorr,0.007,0.021,0.033
+(sum = logit - base),3.8269997,-0.145,3.3470001

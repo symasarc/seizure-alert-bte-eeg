@@ -1,0 +1,12 @@
+{
+ "index": 15.0,
+ "calibration": 2.3,
+ "sample": 27.8,
+ "train_models": 513.9,
+ "predict": 215.4,
+ "rms_report": 0.5,
+ "oof_curves": 664.3,
+ "val_eval": 62.2,
+ "val_curves": 229.3,
+ "best_analysis": 0.8
+}

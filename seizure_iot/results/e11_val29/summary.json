@@ -1,0 +1,35 @@
+{
+ "patients": 29,
+ "recordings": 778,
+ "hours": 2911.5,
+ "39_features": {
+  "source": "e11_cv_20261023_211516",
+  "generic": {
+   "sens": 0.6961,
+   "fa_per_h": 11.394,
+   "detected": 126,
+   "n_seizures": 181
+  },
+  "feedback": {
+   "sens": 0.7459,
+   "fa_per_h": 10.49,
+   "detected": 135,
+   "n_seizures": 181
+  }
+ },
+ "6_features": {
+  "source": "e11_cv_6f_20261114_162840",
+  "generic": {
+   "sens": 0.7182,
+   "fa_per_h": 10.917,
+   "detected": 130,
+   "n_seizures": 181
+  },
+  "feedback": {
+   "sens": 0.779,
+   "fa_per_h": 10.627,
+   "detected": 141,
+   "n_seizures": 181
+  }
+ }
+}

@@ -8,11 +8,10 @@ __pycache__/
 .pytest_cache/
 *.pyc
 
-# generated outputs (measurement results and trained models stay tracked)
-seizure_iot/results/*
-!seizure_iot/results/.gitkeep
-!seizure_iot/results/measure/
-!seizure_iot/results/measure/**
+# generated outputs (result tables, figures and trained models stay tracked; raw predictions and caches do not)
+seizure_iot/results/**/*.joblib
+seizure_iot/results/*cache*/
+seizure_iot/results/cloud/
 *.log
 *.db
 dist/

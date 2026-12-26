@@ -4,9 +4,6 @@ CMP764 Next Generation IoT Applications, Fall 2026, Group 1: Emre Özçatal, Şe
 
 A behind-the-ear (bte) EEG patch detects seizures on the device every second. A gateway on the patient's phone delivers alarms to caregivers' phones over the home network, without internet. A cloud service stores incidents, personalizes each patient's alarm threshold from caregiver labels, and lets a doctor follow every patient.
 
-- **Final report:** *link to be added*
-- **Demo video:** *link to be added*
-
 ## Repository layout
 
 | Folder | What it contains |
@@ -20,7 +17,7 @@ A behind-the-ear (bte) EEG patch detects seizures on the device every second. A 
 | `seizure_iot/configs/default.yaml` | Signal, window, feature, model and path settings |
 | `seizure_iot/tests/` | Python tests |
 | `app/` | Caregiver Android app and doctor web app (Expo / React Native, TypeScript), see `app/README.md` |
-| `docs/` | Cloud API (`API.md`), report source (`final_report.tex`, `progress_report.tex`) and figures |
+| `docs/` | Cloud API (`API.md`) and figures |
 
 ## Requirements
 
